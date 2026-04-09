@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us | Mushroom Organic Farm</title>
+    <meta name="description" content="Contact Mushroom Organic Farm for orders, wholesale inquiries, and farm visits." />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="/">Mushroom Organic Farm</a>
+        <nav class="nav">
+          <a href="/">Home</a>
+          <a href="/shop.html">Shop</a>
+          <a href="/about.html">About Us</a>
+          <a href="/contact.html">Contact Us</a>
+          <a class="cart-link" href="/cart.html">Cart <span id="cart-count">0</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container contact-layout">
+        <section>
+          <div class="section-title left">
+            <p class="eyebrow">Get In Touch</p>
+            <h1>We’d love to hear from you</h1>
+          </div>
+          <div class="card contact-card">
+            <p><strong>Farm Address:</strong> Green Valley Road, Organic Belt, India</p>
+            <p><strong>Email:</strong> hello@mushroomorganicfarm.com</p>
+            <p><strong>Phone:</strong> +91 98765 43210</p>
+            <p><strong>Support Hours:</strong> Monday to Saturday, 9:00 AM to 6:00 PM</p>
+          </div>
+        </section>
+
+        <section class="checkout-box">
+          <h2>Send a Message</h2>
+          <form id="contact-form" class="form">
+            <input type="text" name="name" placeholder="Full Name" required />
+            <input type="email" name="email" placeholder="Email Address" required />
+            <input type="text" name="phone" placeholder="Phone Number" />
+            <textarea name="message" rows="6" placeholder="Write your message" required></textarea>
+            <button class="btn btn-primary full" type="submit">Send Message</button>
+          </form>
+          <p id="contact-message" class="form-message"></p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Message us for retail orders, wholesale supply, or farm partnerships.</p>
+      </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+    <script src="/js/contact.js"></script>
+  </body>
+</html>

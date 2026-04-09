@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cart | Mushroom Organic Farm</title>
+    <meta name="description" content="Review cart items and place your mushroom order online." />
+    <link rel="stylesheet" href="/css/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-wrap">
+        <a class="brand" href="/">Mushroom Organic Farm</a>
+        <nav class="nav">
+          <a href="/">Home</a>
+          <a href="/shop.html">Shop</a>
+          <a href="/about.html">About Us</a>
+          <a href="/contact.html">Contact Us</a>
+          <a class="cart-link" href="/cart.html">Cart <span id="cart-count">0</span></a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="section">
+      <div class="container cart-layout">
+        <section>
+          <div class="section-title left">
+            <p class="eyebrow">Your Cart</p>
+            <h1>Review items before placing your order</h1>
+          </div>
+          <div id="cart-items" class="cart-items"></div>
+        </section>
+
+        <aside class="checkout-box">
+          <h2>Place Order</h2>
+          <p id="cart-summary" class="summary-text">Your total will appear here.</p>
+
+          <form id="order-form" class="form">
+            <input type="text" name="name" placeholder="Full Name" required />
+            <input type="email" name="email" placeholder="Email Address" required />
+            <input type="text" name="phone" placeholder="Phone Number" />
+            <input type="text" name="city" placeholder="City" />
+            <textarea name="address" rows="4" placeholder="Full Delivery Address" required></textarea>
+            <textarea name="note" rows="3" placeholder="Order Note"></textarea>
+            <button class="btn btn-primary full" type="submit">Place Order</button>
+          </form>
+
+          <p id="order-message" class="form-message"></p>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>Fresh harvests, secure ordering, and simple checkout.</p>
+      </div>
+    </footer>
+
+    <script src="/js/main.js"></script>
+    <script src="/js/cart.js"></script>
+  </body>
+</html>
